@@ -74,3 +74,4 @@ Even a small contribution helps me keep creating cute, emotional projects 💖
 - The premium code can be used publicly **only if proper credit is given**:  
   `Website idea & code by @anujbuilds`  
 - Without credit or without explicit permission, public use is **not allowed**.
+
